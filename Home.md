@@ -2,7 +2,5 @@ Projeto idealizado e desenvolvido durante o **Hackathon do Processo Seletivo do 
 
 ![](https://github.com/giselygarcia/foradacaixinha/blob/main/1.PNG?raw=true)
 
-Utilizando um projeto já existente (Abrace seu Bairro) da entrega das cestas básicas para as famílias entregaríamos as cestas em uma caixa personalizada. Com o objetivo de levar conhecimento através do lado externo da caixa, desenvolvemos o "Fora da caixinha" fazendo a junção da lembrança da embalagem do sucrilhos, quando a família recebe a caixa podemos ver que temos um lado com tutoriais pequenos sobre informações diversas voltado para os adultos daquela residência, outro com jogo voltado para idosos, outro com um jogo educativo voltado para as crianças passando informações sobre a pandemia e prevenção de forma simples e divertida.
-
 
 
